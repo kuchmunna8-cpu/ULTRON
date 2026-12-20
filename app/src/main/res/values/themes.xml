@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Ultron" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#050A14</item>
+        <item name="android:statusBarColor">#050A14</item>
+        <item name="android:navigationBarColor">#050A14</item>
+    </style>
+</resources>
