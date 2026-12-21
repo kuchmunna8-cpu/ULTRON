@@ -41,7 +41,7 @@ class VoiceEngine(private val ctx: Context) {
     fun speak(text: String, lang: String, rate: Float, pitch: Float, voiceName: String, onDone: () -> Unit) {
         val clean = clean(text)
         if (clean.isBlank()) { onDone(); return }
-        val run = {
+                val run: () -> Unit = {
             val t = tts
             if (t == null) onDone() else {
                 var set = false
